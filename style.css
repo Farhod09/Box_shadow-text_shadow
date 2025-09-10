@@ -1,0 +1,225 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1340px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body {
+  background: #000000;
+}
+
+header {
+  background-image: url(./images/counter.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 140vh;
+}
+
+.header__contents {
+  display: flex;
+  flex-direction: column;
+  gap: 132px;
+}
+.header__contents__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 31px;
+  height: 100px;
+}
+.header__contents__top__left {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.header__contents__top__left img {
+  cursor: pointer;
+}
+.header__contents__top__left button {
+  cursor: pointer;
+  margin-left: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 19px;
+  gap: 21px;
+  border: 0;
+  background: rgba(0, 159, 245, 0.7098039216);
+  box-shadow: 0px 4px 4px 0px #dad3ff;
+  border-radius: 10px;
+}
+.header__contents__top__left button span {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+.header__contents__top__left p {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  color: #d5d5d6;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.89);
+}
+.header__contents__top h3 {
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.89);
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  color: #d5d5d6;
+  line-height: 100%;
+  letter-spacing: 0%;
+  cursor: pointer;
+}
+.header__contents .header__button {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  text-shadow: 0px 4px 4px rgb(0, 71, 255);
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 21px 38px;
+  width: -moz-max-content;
+  width: max-content;
+  margin: 0 auto;
+  background: rgb(255, 198, 17);
+  border: 11px solid rgb(90, 85, 85);
+  border-radius: 50px;
+  cursor: pointer;
+}
+.header__contents__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__contents__bottom .card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 8px 7px 20px 0px rgb(255, 255, 255);
+}
+.header__contents__bottom .card__text {
+  width: 100%;
+  background: rgb(31, 31, 31);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header__contents__bottom .card__text h3 {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 36px;
+  color: rgb(0, 0, 0);
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-shadow: 0px 4px 4px rgb(255, 194, 0);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 58px;
+  margin-top: 61px;
+  margin-bottom: 76px;
+}
+.main h1 {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 64px;
+  text-shadow: 0px 4px 4px rgb(255, 255, 255);
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgb(90, 85, 85);
+  text-align: center;
+}
+.main__body {
+  display: flex;
+  flex-direction: column;
+  gap: 160px;
+}
+.main__body__card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main__body__card__text {
+  width: 663px;
+  display: flex;
+  flex-direction: column;
+  gap: 104px;
+}
+.main__body__card__text p {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 27px;
+  color: white;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.main__body__card__text button {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 27px;
+  color: black;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 14px 71px;
+  background: #ffc200;
+  box-shadow: 0px 7px 12.8px 0px #ffffff;
+  border: 0;
+  width: -moz-max-content;
+  width: max-content;
+  transition: 0.4s ease-in;
+  cursor: pointer;
+}
+.main__body__card__text button:hover {
+  background: #535353;
+  color: white;
+  text-shadow: 0px 4px 4px rgba(4, 4, 4, 0.8117647059);
+}
+.main__body__card:nth-child(2) {
+  flex-direction: row-reverse;
+}
+
+footer {
+  height: 158px;
+  background: #ffc611;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 34px;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}/*# sourceMappingURL=style.css.map */
